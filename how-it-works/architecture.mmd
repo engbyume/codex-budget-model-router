@@ -1,0 +1,5 @@
+flowchart LR
+  User["Task Request"] --> Agent["Codex Agent"]
+  Agent --> Skill["SKILL.md (Routing Rules)"]
+  Skill --> AgentsDir["agents/ (Role Profiles)"]
+  AgentsDir --> Choice["Selected Model & Effort Tier"]
